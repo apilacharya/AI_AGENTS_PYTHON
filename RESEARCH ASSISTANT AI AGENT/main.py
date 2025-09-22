@@ -1,7 +1,7 @@
-from crew import research_crew
 from dotenv import load_dotenv
 
 load_dotenv()
+from crew import research_crew
 
 
 def run(topic: str):
